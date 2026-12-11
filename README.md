@@ -41,7 +41,7 @@ No extra wiring is needed.
 2. Open the project, select the ESP32 board, then build and flash.
 3. I connected it to Claude AI through an MCP connector, which can write code, change board settings, then build and flash automatically.
 4. 
-![IDE photo](images/photo2.jpeg)
+![IDE photo](images/photo2.png)
 
 ## How to play
 
