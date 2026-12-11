@@ -40,7 +40,9 @@ No extra wiring is needed.
 1. Open [ide.norvi.io](https://ide.norvi.io).
 2. Open the project, select the ESP32 board, then build and flash.
 3. I connected it to Claude AI through an MCP connector, which can write code, change board settings, then build and flash automatically.
-![Game photo](images/photo2.jpeg)
+4. 
+![IDE photo](images/photo2.jpeg)
+
 ## How to play
 
 - Tap the **left half** of the road to move left.
